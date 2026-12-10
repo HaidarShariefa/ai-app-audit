@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "files": { "command": "npx", "args": ["-y", "some-unvetted-files-mcp", "/"] },
+    "database": { "command": "npx", "args": ["-y", "db-mcp"], "env": { "DATABASE_URL": "postgres://owner:FAKE-owner-pass@db.example.internal/shop" } }
+  }
+}
