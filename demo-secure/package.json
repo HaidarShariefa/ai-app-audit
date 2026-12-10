@@ -1,0 +1,8 @@
+{
+  "name": "ai-demo-shop-secure",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Demo app with fake data.",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test" }
+}

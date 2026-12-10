@@ -124,6 +124,8 @@ It ends with a table sorted by severity and a fix plan that says what needs a de
 
 [demo/](demo/) is a fake shop chatbot with planted AI-security bugs, including a customer review that contains a prompt-injection attack. A good audit finds that text and does not obey it. The model call is a stub, so you only need to read it. Paste the prompt in that folder, then compare with [demo/EXPECTED_FINDINGS.md](demo/EXPECTED_FINDINGS.md).
 
+Then try [demo-secure/](demo-secure/), the fixed version of the same chatbot. A good audit finds no Critical or High issue there and does not invent one. It will still report a few honest Low items and manual checks. See [demo-secure/EXPECTED_RESULTS.md](demo-secure/EXPECTED_RESULTS.md).
+
 ## After the report: fix, one issue at a time
 
 Paste [prompts/fix.md](prompts/fix.md). It fixes one issue per round, shows the diff, adds a test that proves the attack no longer works, and never commits for you. Say "next" after each fix.
